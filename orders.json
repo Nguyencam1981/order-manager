@@ -1,0 +1,20 @@
+[
+    {
+        "id": 1,
+        "name": "a",
+        "quantity": 1,
+        "status": "Mới"
+    },
+    {
+        "id": 2,
+        "name": "b",
+        "quantity": 2,
+        "status": "Mới"
+    },
+    {
+        "id": 3,
+        "name": "c",
+        "quantity": 3,
+        "status": "Mới"
+    }
+]

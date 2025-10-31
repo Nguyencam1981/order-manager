@@ -1,0 +1,3 @@
+python src/manager_app.py
+OR
+ python -m main_app
